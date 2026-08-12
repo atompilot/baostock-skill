@@ -1,3 +1,5 @@
+
+
 English | [中文](README.zh-CN.md)
 
 # baostock-skill
@@ -110,6 +112,7 @@ baostock-skill/
 
 - [BaoStock Official](https://www.baostock.com) — The data platform
 - [baostock on PyPI](https://pypi.org/project/baostock/) — `pip install baostock`
+- [BaoStock GitHub](https://github.com/baostock/baostock) — Official source code
 - [atompilot/claude-code-plugins](https://github.com/atompilot/claude-code-plugins) — More Claude Code plugins
 
 ## License
